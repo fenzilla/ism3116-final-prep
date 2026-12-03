@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ISM 3116 Final Exam Prep</title>
+  <meta name="description" content="Practice questions for the ISM 3116 final exam (Chapters 5, 6, 10, 11).">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23003366'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3EF%3C/text%3E%3C/svg%3E">
+  <script>
+    // Apply the saved or system theme before first paint (no flash).
+    (function () {
+      var t = null;
+      try { t = (JSON.parse(localStorage.getItem('ism3116-final-prep-v1') || '{}')).theme || null; } catch (e) {}
+      if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <h1 class="site-title"><a href="#home">ISM 3116 Final Exam Prep <span class="sep">·</span> <span class="chapters">Chapters 5, 6, 10, 11</span></a></h1>
+      <button id="theme-toggle" class="btn btn-ghost theme-toggle" type="button" aria-label="Switch to dark mode">
+        <span aria-hidden="true" class="theme-icon">☾</span><span class="theme-label">Dark</span>
+      </button>
+    </div>
+    <nav class="wrap tabs" aria-label="Study modes">
+      <a href="#home" data-route="home" aria-label="Home"><span class="full">Home</span><span class="short">Home</span></a>
+      <a href="#study" data-route="study" aria-label="Study Guide"><span class="full">Study Guide</span><span class="short">Study</span></a>
+      <a href="#flash" data-route="flash" aria-label="Flashcards"><span class="full">Flashcards</span><span class="short">Cards</span></a>
+      <a href="#quiz" data-route="quiz" aria-label="Quiz Game"><span class="full">Quiz Game</span><span class="short">Quiz</span></a>
+      <a href="#final" data-route="final" aria-label="Practice Final"><span class="full">Practice Final</span><span class="short">Final</span></a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <div id="storage-note" class="notice" hidden>Your browser is blocking storage, so progress won't be saved after you close this page. Everything else works normally.</div>
+    <div id="view" aria-live="polite"><p class="loading">Loading questions…</p></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Practice questions written from course material. These are not the exam questions. Built by Prof. Fenick for ISM 3116.</div>
+  </footer>
+
+  <div id="sr-status" class="sr-only" role="status" aria-live="assertive"></div>
+  <script src="js/quiz-core.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

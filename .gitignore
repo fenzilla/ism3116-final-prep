@@ -1,0 +1,6 @@
+# PRIVATE: real exam bank and the answer-mapping review file. Never commit or publish.
+ism3116_final_question_bank.json
+review.csv
+private/
+screenshots/
+node_modules/

@@ -1,0 +1,2072 @@
+{
+  "title": "ISM 3116 Final Exam Prep: practice questions",
+  "note": "Practice questions written from course material. These are not the exam questions.",
+  "chapters": {
+    "5": "Predictive Analytics I: Data Mining Process, Methods, and Algorithms",
+    "6": "Predictive Analytics II: Text, Web, and Social Media Analytics",
+    "10": "New AI-Based Trends in Analytics and Data Science",
+    "11": "Ethical, Privacy and Managerial Considerations in Analytics"
+  },
+  "answer_field_note": "\"answer\" is the 0-based index into \"choices\" of the correct choice.",
+  "counts": {
+    "5": 43,
+    "6": 44,
+    "10": 41,
+    "11": 43,
+    "total": 171
+  },
+  "questions": [
+    {
+      "id": "P05-01",
+      "chapter": 5,
+      "question": "A manager is explaining why businesses have embraced data mining. Which factor does NOT belong in that explanation?",
+      "choices": [
+        "Fiercer worldwide competition",
+        "Realizing that large data stores hold value nobody has tapped",
+        "Rapid growth in data processing and storage capabilities",
+        "A surge in corporate mergers and acquisitions"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P05-02",
+      "chapter": 5,
+      "question": "Each descriptive word in the definition of data mining has a meaning. Which interpretation is WRONG?",
+      "choices": [
+        "'Novel' means it uncovers patterns no one knew before",
+        "'Valid' means the patterns should still hold on new data",
+        "'Process' means data mining is a single-step task",
+        "'Potentially useful' means results should produce a business benefit"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P05-03",
+      "chapter": 5,
+      "question": "Why might an analytics team spread a data mining job across many processors working at once?",
+      "choices": [
+        "It removes the need to clean the data",
+        "The data volumes and computing workload are enormous",
+        "It makes the results easier to interpret",
+        "It turns unsupervised learning into supervised learning"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P05-04",
+      "chapter": 5,
+      "question": "A colleague lists other names people use for data mining. Which term on the list is NOT one of them?",
+      "choices": [
+        "Data browsing",
+        "Information harvesting",
+        "Data dredging",
+        "Pattern searching"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P05-05",
+      "chapter": 5,
+      "question": "Data mining is defined by several traits. Which description contradicts that definition?",
+      "choices": [
+        "It looks for patterns that are new",
+        "Its findings should be potentially useful",
+        "Its findings should ultimately be understandable",
+        "It is a trivial, simple process"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P05-06",
+      "chapter": 5,
+      "question": "A bank uses records of past loans to learn patterns, then assigns each new applicant to 'will repay' or 'will default.' Which broad data mining method is this?",
+      "choices": [
+        "Clustering",
+        "Association rule mining",
+        "Classification",
+        "Link analysis"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P05-07",
+      "chapter": 5,
+      "question": "A retailer wants to split its customers into natural groups whose members have similar features, with no predefined groups. Which method fits?",
+      "choices": [
+        "Classification",
+        "Clustering",
+        "Regression",
+        "Sequence analysis"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P05-08",
+      "chapter": 5,
+      "question": "After a clustering run, what should the members of each resulting segment have in common?",
+      "choices": [
+        "Characteristics that are alike",
+        "The same data collection method",
+        "An identical volume of data",
+        "The same source database"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P05-09",
+      "chapter": 5,
+      "question": "An analyst is comparing two classification models. Which criterion is NOT used to assess them?",
+      "choices": [
+        "Robustness",
+        "Interpretability",
+        "Scalability",
+        "Volume"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P05-10",
+      "chapter": 5,
+      "question": "Which claim about data mining is FALSE?",
+      "choices": [
+        "The name 'data mining' is fairly recent",
+        "Its techniques grew out of statistics and artificial intelligence",
+        "The underlying ideas are fairly recent",
+        "Global competition makes using it more important"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P05-11",
+      "chapter": 5,
+      "question": "A team wants the most complete, end-to-end methodology for running a data mining project. Which should it choose?",
+      "choices": [
+        "SEMMA",
+        "CRISP-DM",
+        "KDD Process",
+        "Six Sigma"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P05-12",
+      "chapter": 5,
+      "question": "A model predicts next month's sales in dollars. Because the target is a number, this prediction problem is best called:",
+      "choices": [
+        "Regression",
+        "Classification",
+        "Clustering",
+        "Link analysis"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P05-13",
+      "chapter": 5,
+      "question": "A model keeps making accurate predictions even when the data contain a lot of noise. Which property does this show?",
+      "choices": [
+        "Scalability",
+        "Speed",
+        "Interpretability",
+        "Robustness"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P05-14",
+      "chapter": 5,
+      "question": "A method can still build its prediction model efficiently when the data set grows very large. That quality is called:",
+      "choices": [
+        "Robustness",
+        "Accuracy",
+        "Scalability",
+        "Interpretability"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P05-15",
+      "chapter": 5,
+      "question": "A model is tested on 100 actual positive cases and correctly flags 80 of them. How is its true positive rate calculated?",
+      "choices": [
+        "Correct positives divided by the number of actual negatives",
+        "Correct positives divided by all actual positives",
+        "Correct positives divided by (correct positives + negatives it wrongly labeled positive)",
+        "Correct positives divided by (correct positives + negatives it labeled correctly)"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P05-16",
+      "chapter": 5,
+      "question": "A grocery chain looks for items that shoppers tend to place in the same cart together. What is this technique called?",
+      "choices": [
+        "Association rule mining",
+        "Cluster analysis",
+        "Classification",
+        "K-fold cross validation"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P05-17",
+      "chapter": 5,
+      "question": "Before releasing a public data set, a provider wants to protect the anonymity of the people in it. What is its main approach?",
+      "choices": [
+        "Asking users to promise they will use it ethically",
+        "Keeping names but altering other values",
+        "Telling each person whenever their record is used",
+        "Removing names, SSNs and other identifying fields"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P05-18",
+      "chapter": 5,
+      "question": "According to the case study, why did Target's marketing send baby-product ads to a teenager?",
+      "choices": [
+        "It mistook her for a different, older shopper whose name was similar",
+        "It mailed the ads to every woman in her neighborhood",
+        "Its model predicted pregnancy from her purchase patterns",
+        "It ran a promotion aimed at all teens in her area"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P05-19",
+      "chapter": 5,
+      "question": "Which belief about data mining is a myth?",
+      "choices": [
+        "Mining data takes several deliberate, planned steps",
+        "You must build a dedicated, separate database before you can mine data",
+        "Today's tools are ready for nearly any business",
+        "Web-based tools let managers of any education level mine data"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P05-20",
+      "chapter": 5,
+      "question": "Which statement about data mining reflects reality rather than myth?",
+      "choices": [
+        "Any firm can benefit as long as its data truly mirror its operations or customers",
+        "It delivers instant predictions like a crystal ball",
+        "Only people with advanced degrees can do it",
+        "It is not ready yet for mainstream business use"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P05-21",
+      "chapter": 5,
+      "question": "An analyst is grouping techniques under 'association.' Which one belongs somewhere else?",
+      "choices": [
+        "Market-basket analysis",
+        "Link analysis",
+        "Sequence analysis",
+        "Time series analysis"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P05-22",
+      "chapter": 5,
+      "question": "'Data dredging,' 'information harvesting' and 'data archaeology' are other names for what?",
+      "choices": [
+        "Data science",
+        "Predictive modeling",
+        "Data mining",
+        "Text mining"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P05-23",
+      "chapter": 5,
+      "question": "Data mining draws on several older fields. Which field is NOT one of its foundations?",
+      "choices": [
+        "Statistics",
+        "Computational linguistics",
+        "Artificial intelligence",
+        "Information visualization"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P05-24",
+      "chapter": 5,
+      "question": "Which methodology was created by a group of companies as an open, non-proprietary standard for data mining?",
+      "choices": [
+        "CRISP-DM",
+        "SEMMA",
+        "KDD Process",
+        "Six Sigma"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P05-25",
+      "chapter": 5,
+      "question": "Which data mining technique learns without supervision (unsupervised learning)?",
+      "choices": [
+        "Regression",
+        "Classification",
+        "Time series analysis",
+        "Link analysis"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P05-26",
+      "chapter": 5,
+      "question": "Prediction often leans on experience and opinion. Which related term describes estimates built from data and models?",
+      "choices": [
+        "Clustering",
+        "Market-basket analysis",
+        "Forecasting",
+        "Sequence analysis"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P05-27",
+      "chapter": 5,
+      "question": "Data mining begins with a loose discovery goal. Which discipline instead starts from a clearly stated proposition and hypothesis?",
+      "choices": [
+        "Clustering",
+        "Statistics",
+        "Forecasting",
+        "Market-basket analysis"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P05-28",
+      "chapter": 5,
+      "question": "Which technique relies on supervised rather than unsupervised learning?",
+      "choices": [
+        "Time series analysis",
+        "Clustering",
+        "Link analysis",
+        "Market-basket analysis"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P05-29",
+      "chapter": 5,
+      "question": "Neural networks can be applied to which kind of data mining task?",
+      "choices": [
+        "Only classification",
+        "Only regression",
+        "Only association rule mining",
+        "Both classification and regression"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P05-30",
+      "chapter": 5,
+      "question": "A classmate makes four claims about CRISP-DM. Which one is wrong?",
+      "choices": [
+        "It has six steps carried out in order",
+        "Teams often loop back to earlier steps",
+        "SAS created and popularized it",
+        "It is the most widely used standard process for data mining"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P05-31",
+      "chapter": 5,
+      "question": "What is the key difference between classification and regression?",
+      "choices": [
+        "Only regression is a prediction method",
+        "Classification predicts a category; regression predicts a number",
+        "Both rely on unsupervised learning",
+        "Regression needs non-numeric inputs; classification needs numeric ones"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P05-32",
+      "chapter": 5,
+      "question": "When judging a classification model, which consideration is NOT on the standard list?",
+      "choices": [
+        "Concurrency",
+        "Robustness",
+        "Scalability",
+        "Interpretability"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P05-33",
+      "chapter": 5,
+      "question": "An analyst randomly divides a data set into several roughly equal-sized, non-overlapping parts, then trains and tests the model repeatedly, holding out a different part for testing each time. What is this called?",
+      "choices": [
+        "Single split",
+        "Area under the curve",
+        "Stratified random sampling",
+        "K-fold cross validation"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P05-34",
+      "chapter": 5,
+      "question": "Which technique keeps splitting the training data into smaller groups until each group is mostly one class?",
+      "choices": [
+        "Association rule mining",
+        "K-means",
+        "Decision tree",
+        "Ensemble modeling"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P05-35",
+      "chapter": 5,
+      "question": "Which algorithm would you NOT use to grow a decision tree?",
+      "choices": [
+        "CART",
+        "K-means",
+        "CHAID",
+        "ID3"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P05-36",
+      "chapter": 5,
+      "question": "Thanks to its success in retail, association rule mining has a popular nickname. What is it?",
+      "choices": [
+        "Market-basket analysis",
+        "Cluster analysis",
+        "Customer analytics",
+        "Ensemble modeling"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P05-37",
+      "chapter": 5,
+      "question": "Which algorithm is the most common way to find association rules, by searching for item subsets that appear in enough transactions to meet a minimum count?",
+      "choices": [
+        "K-means",
+        "Gini index",
+        "CHAID",
+        "Apriori"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P05-38",
+      "chapter": 5,
+      "question": "A team needs to segment data into clusters. Which method would NOT be used for that?",
+      "choices": [
+        "K-means",
+        "Neural networks",
+        "Support vector machines (SVM)",
+        "Genetic algorithms"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P05-39",
+      "chapter": 5,
+      "question": "A team blends the predictions of three different models to get one better prediction. This is called:",
+      "choices": [
+        "Association rule mining",
+        "Ensemble modeling",
+        "K-fold cross validation",
+        "Decision tree modeling"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P05-40",
+      "chapter": 5,
+      "question": "Which method does NOT belong among classification techniques?",
+      "choices": [
+        "Linear regression",
+        "Decision trees",
+        "Neural networks",
+        "Support vector machines (SVM)"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P05-41",
+      "chapter": 5,
+      "question": "Which choice is a well-known technique for prediction?",
+      "choices": [
+        "K-means",
+        "Apriori",
+        "Link analysis",
+        "Support vector machines (SVM)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P05-42",
+      "chapter": 5,
+      "question": "Which statement about classification accuracy metrics is incorrect?",
+      "choices": [
+        "Accuracy estimates come mainly from the confusion matrix",
+        "Sensitivity is another name for the true positive rate",
+        "Specificity is just another name for precision",
+        "Recall equals true positives ÷ (true positives + false negatives)"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P05-43",
+      "chapter": 5,
+      "question": "Which measure is NOT used to evaluate association rules?",
+      "choices": [
+        "Support",
+        "Consistency",
+        "Confidence",
+        "Lift"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P06-01",
+      "chapter": 6,
+      "question": "In the chapter's opening story about IBM's Watson, which feature was NOT part of the system's architecture?",
+      "choices": [
+        "An engine that could move to a new field with no changes at all",
+        "Running many hypotheses in parallel at the same time",
+        "A confidence layer that ranks and merges answers",
+        "Combining shallow and deep knowledge"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P06-02",
+      "chapter": 6,
+      "question": "In a text mining project, breaking a passage of text down into its lowest-level pieces is called:",
+      "choices": [
+        "Stemming",
+        "Word sense disambiguation",
+        "Polarity classification",
+        "Tokenizing"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P06-03",
+      "chapter": 6,
+      "question": "Which task is generally NOT a hard problem for natural language processing?",
+      "choices": [
+        "Grasping the context of a statement",
+        "Telling apart words that have multiple meanings",
+        "Splitting English text into separate words",
+        "Spotting typos and grammar mistakes"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P06-04",
+      "chapter": 6,
+      "question": "Natural language processing is connected to which fields?",
+      "choices": [
+        "Artificial intelligence",
+        "Computational linguistics",
+        "Text mining",
+        "All of the other answers are true"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P06-05",
+      "chapter": 6,
+      "question": "Which idea falls outside information retrieval?",
+      "choices": [
+        "Topic modeling",
+        "Search engines",
+        "Document matching",
+        "Link analysis"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P06-06",
+      "chapter": 6,
+      "question": "Which review expresses its opinion implicitly rather than explicitly?",
+      "choices": [
+        "The restaurant we tried was awful",
+        "This new phone is excellent",
+        "The concert last night was a complete failure",
+        "The repair service for my laptop was a joke"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P06-07",
+      "chapter": 6,
+      "question": "In text mining, what is the 'corpus'?",
+      "choices": [
+        "A sentiment score",
+        "A clustering algorithm",
+        "The set of text documents being analyzed",
+        "A classification algorithm"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P06-08",
+      "chapter": 6,
+      "question": "A 'voice of the market' sentiment application is mainly concerned with:",
+      "choices": [
+        "The structure of hyperlinks between Web pages",
+        "Customer sentiment summed up at the aggregate level",
+        "How employees feel inside the company",
+        "Price movements on the stock exchange"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P06-09",
+      "chapter": 6,
+      "question": "You are starting a sentiment analysis project on English product reviews. How should you pick a lexicon?",
+      "choices": [
+        "Choose an English lexicon that suits the project, using your judgment",
+        "Use the one official English lexicon only",
+        "Any general English lexicon will do",
+        "Always build a brand-new lexicon yourself"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P06-10",
+      "chapter": 6,
+      "question": "In text analysis, what does a lexicon contain?",
+      "choices": [
+        "Customers and the products they bought",
+        "Customer reviews and their phrases",
+        "Web pages and the links between them",
+        "Words along with their synonyms and meanings"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P06-11",
+      "chapter": 6,
+      "question": "Finding sentiment orientation by semantically labeling and aggregating terms works best for documents of what size?",
+      "choices": [
+        "Medium to large",
+        "Large only",
+        "Small to medium",
+        "Any size equally well"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P06-12",
+      "chapter": 6,
+      "question": "A researcher pulls the article text from thousands of Web pages to analyze it. Which kind of Web mining is this?",
+      "choices": [
+        "Web usage mining",
+        "Web content mining",
+        "Web structure mining",
+        "Search engine optimization"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P06-13",
+      "chapter": 6,
+      "question": "A search engine's indexer splits a Web page into its parts, picks out meaningful terms and indexes them by rules. Which step is this?",
+      "choices": [
+        "Parsing the documents",
+        "Preprocessing the documents",
+        "Building the term-by-document matrix",
+        "Word sense disambiguation"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P06-14",
+      "chapter": 6,
+      "question": "A small business hires someone to move its Web site higher in search results. What process is this?",
+      "choices": [
+        "Web usage mining",
+        "Polarity classification",
+        "Web structure mining",
+        "Search engine optimization"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P06-15",
+      "chapter": 6,
+      "question": "Web analytics is commonly split into which two types?",
+      "choices": [
+        "Old-school and new-school",
+        "Bing-based and Google-based",
+        "On-site and off-site",
+        "Data-driven and subjective"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P06-16",
+      "chapter": 6,
+      "question": "When measuring how usable a Web site is, which item is NOT a usability metric?",
+      "choices": [
+        "Page views",
+        "User profiles",
+        "Time on site",
+        "Number of downloads"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P06-17",
+      "chapter": 6,
+      "question": "Which claim about Web site conversion statistics is false?",
+      "choices": [
+        "Anyone who starts a purchase is required to finish it",
+        "Visitors are classified as new or returning",
+        "Conversion rate is visitors who take the action divided by total visitors",
+        "Exit rates can help explain why visitors left"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P06-18",
+      "chapter": 6,
+      "question": "How does Web-based social media differ most from traditional publishing?",
+      "choices": [
+        "It is mostly run by governments and big firms",
+        "Its content varies less in quality",
+        "It is written in different language structures",
+        "The cost to own and run it is different"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P06-19",
+      "chapter": 6,
+      "question": "Advanced social media analytics mainly focuses on:",
+      "choices": [
+        "Building a list of your followers",
+        "Finding which groups link to each other",
+        "Examining the content of online conversations",
+        "Ranking the biggest online influencers"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P06-20",
+      "chapter": 6,
+      "question": "What is the name of the massively parallel, evidence-based computing architecture behind IBM's Watson?",
+      "choices": [
+        "Deep Blue",
+        "DeepQA",
+        "WordNet",
+        "Jeopardy!"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P06-21",
+      "chapter": 6,
+      "question": "Words that look identical in spelling and syntax but have different meanings are called:",
+      "choices": [
+        "Polysemes",
+        "Antonyms",
+        "Tokens",
+        "Lexicons"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P06-22",
+      "chapter": 6,
+      "question": "A program reads the word 'bat' and must use the surrounding sentence to decide which meaning is intended. What is this task called?",
+      "choices": [
+        "Stemming",
+        "Tokenizing",
+        "Part-of-speech tagging",
+        "Word sense disambiguation"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P06-23",
+      "chapter": 6,
+      "question": "A company scans thousands of reviews and posts to find favorable and unfavorable opinions about its products. What technique is this?",
+      "choices": [
+        "Morphology determination",
+        "Part-of-speech tagging",
+        "Sentiment analysis",
+        "Topic modeling"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P06-24",
+      "chapter": 6,
+      "question": "Which hand-built database lists English words with definitions, synonym sets, and semantic relations among those sets?",
+      "choices": [
+        "Corpus",
+        "WordNet",
+        "DeepQA",
+        "Term-by-document matrix"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P06-25",
+      "chapter": 6,
+      "question": "Which step is NOT one of the three high-level tasks of the text mining process?",
+      "choices": [
+        "Identify the problem",
+        "Establish the corpus",
+        "Create the term-document matrix",
+        "Extract knowledge"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P06-26",
+      "chapter": 6,
+      "question": "A term-document matrix is huge and sparse. Which approach is NOT a recommended way to shrink it?",
+      "choices": [
+        "Applying singular value decomposition",
+        "Having domain experts prune terms",
+        "Dropping terms that occur rarely in few documents",
+        "Running a statistical correlation analysis"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P06-27",
+      "chapter": 6,
+      "question": "Which sentiment analysis application drives customer experience management, aiming to build a close relationship with each customer?",
+      "choices": [
+        "Brand management",
+        "Competitive intelligence",
+        "Voice of the customer",
+        "Voice of the market"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P06-28",
+      "chapter": 6,
+      "question": "Labeling an opinionated review as either overall positive or overall negative is known as:",
+      "choices": [
+        "Target identification",
+        "Polarity classification",
+        "Tokenizing",
+        "Topic modeling"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P06-29",
+      "chapter": 6,
+      "question": "Web mining has three main categories. Which choice is NOT one of them?",
+      "choices": [
+        "Source mining",
+        "Content mining",
+        "Structure mining",
+        "Usage mining"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P06-30",
+      "chapter": 6,
+      "question": "What automated programs does a search engine send out to read through Web site content?",
+      "choices": [
+        "Regressors",
+        "Translators",
+        "Hubs",
+        "Spiders"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P06-31",
+      "chapter": 6,
+      "question": "A Web page whose main job is to point to many authoritative pages is called a:",
+      "choices": [
+        "Spoke",
+        "Home page",
+        "Hub",
+        "Entry page"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P06-32",
+      "chapter": 6,
+      "question": "Studying the hyperlinks embedded in Web pages to extract useful information is called:",
+      "choices": [
+        "Web content mining",
+        "Web structure mining",
+        "Web usage mining",
+        "Text mining"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P06-33",
+      "chapter": 6,
+      "question": "Which part is NOT in the development cycle of a search engine?",
+      "choices": [
+        "Ranker",
+        "Crawler",
+        "Indexer",
+        "Scheduler"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P06-34",
+      "chapter": 6,
+      "question": "A search engine's document indexer performs several tasks. Which one is NOT among them?",
+      "choices": [
+        "Preprocessing the documents",
+        "Parsing the documents",
+        "Building the term-by-document matrix",
+        "Analyzing the documents"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P06-35",
+      "chapter": 6,
+      "question": "Your ad campaigns drive visitors to your site through several channels. Which source is NOT one of those traffic channels?",
+      "choices": [
+        "Search engines",
+        "Referral Web sites",
+        "Word of mouth",
+        "Direct entries"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P06-36",
+      "chapter": 6,
+      "question": "You want to know whether a Web page is meeting its specific marketing objective. Which statistics should you look at?",
+      "choices": [
+        "Parsing accuracy",
+        "Conversion statistics",
+        "Inferential statistics",
+        "Polarity scores"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P06-37",
+      "chapter": 6,
+      "question": "Which tip is NOT a recommended best practice for social media analytics?",
+      "choices": [
+        "Chase down hard-to-track users",
+        "Use measurement to guide, not to rate",
+        "Find your most powerful influencers",
+        "Look past your own brand"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P06-38",
+      "chapter": 6,
+      "question": "In social network analysis, which connection metric captures ties between people who are geographically close to each other?",
+      "choices": [
+        "Mutuality",
+        "Cohesion",
+        "Homophily",
+        "Propinquity"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P06-39",
+      "chapter": 6,
+      "question": "Which segmentation metric measures how strong the bonds are among members of a social network?",
+      "choices": [
+        "Propinquity",
+        "Multiplexity",
+        "Cohesion",
+        "Mutuality"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P06-40",
+      "chapter": 6,
+      "question": "Which technique is NOT a topic modeling approach?",
+      "choices": [
+        "Latent semantic analysis",
+        "Singular value decomposition",
+        "Latent Dirichlet allocation",
+        "Latent semantic indexing"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P06-41",
+      "chapter": 6,
+      "question": "A researcher wants to find the main themes running through thousands of articles. Which popular topic modeling approach should they use?",
+      "choices": [
+        "Latent Dirichlet allocation",
+        "Singular value decomposition",
+        "Polarity classification",
+        "Tokenizing"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P06-42",
+      "chapter": 6,
+      "question": "In Latent Dirichlet allocation, which element is hidden and must be inferred?",
+      "choices": [
+        "Words",
+        "Documents",
+        "Indexes",
+        "Topics"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P06-43",
+      "chapter": 6,
+      "question": "Which task is NOT on the list of those NLP has been applied to successfully?",
+      "choices": [
+        "Question answering",
+        "Summarization",
+        "Semantic understanding",
+        "Speech recognition"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P06-44",
+      "chapter": 6,
+      "question": "To decide whether an individual word is positive or negative, what do sentiment analysis tools mostly rely on?",
+      "choices": [
+        "Morphology",
+        "A lexicon",
+        "Singular value decomposition",
+        "Web structure mining"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P10-01",
+      "chapter": 10,
+      "question": "The food-safety prediction case at the start of the chapter compared several machine learning methods. Which one was NOT among them?",
+      "choices": [
+        "Naïve Bayes (NB)",
+        "Support vector machines (SVM)",
+        "Long short-term memory (LSTM)",
+        "K-nearest neighbor (KNN)"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P10-02",
+      "chapter": 10,
+      "question": "In the chapter's opening food-safety prediction case, which model type predicted best, especially for unusual outlier cases?",
+      "choices": [
+        "Support vector machines (SVM)",
+        "K-nearest neighbor (KNN)",
+        "Naïve Bayes (NB)",
+        "Long short-term memory (LSTM)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P10-03",
+      "chapter": 10,
+      "question": "A startup rents dynamically scalable, virtualized computing resources over the Internet instead of buying servers. This is:",
+      "choices": [
+        "Edge computing",
+        "Quantum computing",
+        "Cloud computing",
+        "In-database analytics"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P10-04",
+      "chapter": 10,
+      "question": "Cloud computing grew out of earlier trends. Which one is NOT one of them?",
+      "choices": [
+        "Utility computing",
+        "Quantum computing",
+        "Application service providers",
+        "Software as a service"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P10-05",
+      "chapter": 10,
+      "question": "When people say 'the cloud' in cloud computing, they usually mean:",
+      "choices": [
+        "The Internet",
+        "A data warehouse",
+        "Edge devices",
+        "Virtual reality"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P10-06",
+      "chapter": 10,
+      "question": "Which company is NOT presented as a provider of cloud-computing services?",
+      "choices": [
+        "Amazon",
+        "Adobe",
+        "Salesforce",
+        "Gartner"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P10-07",
+      "chapter": 10,
+      "question": "In service-oriented decision support, which component is NOT offered to users as a service, alone or bundled?",
+      "choices": [
+        "Data warehouses",
+        "Online analytical processing (OLAP)",
+        "Online transaction processing (OLTP)",
+        "End-user components"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P10-08",
+      "chapter": 10,
+      "question": "With which cloud model can any business process reach data no matter where it is stored?",
+      "choices": [
+        "Information as a service",
+        "Data as a service (DaaS)",
+        "Integration as a service",
+        "Infrastructure as a service (IaaS)"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P10-09",
+      "chapter": 10,
+      "question": "Applications often use open data standards to access data. Which one is NOT typically used that way?",
+      "choices": [
+        "NoSQL",
+        "SQL",
+        "XML",
+        "XQuery"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P10-10",
+      "chapter": 10,
+      "question": "Which is NOT an advantage of data as a service (DaaS)?",
+      "choices": [
+        "Data quality improves because updates happen in one place",
+        "Accessing the data is simple",
+        "Changes are minimal, so reimplementing is easy",
+        "It makes integrating and processing huge data sets effortless"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P10-11",
+      "chapter": 10,
+      "question": "Which product is a leading example of desktop as a service?",
+      "choices": [
+        "Microsoft Azure",
+        "Google Cloud",
+        "Amazon WorkSpace",
+        "Snowflake"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P10-12",
+      "chapter": 10,
+      "question": "An office uses an app that runs entirely on the provider's remote computers in the cloud. Which cloud model is this?",
+      "choices": [
+        "Platform as a service (PaaS)",
+        "Software as a service (SaaS)",
+        "Infrastructure as a service (IaaS)",
+        "Data as a service (DaaS)"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P10-13",
+      "chapter": 10,
+      "question": "With which cloud offering does the vendor manage the largest share of the technology stack?",
+      "choices": [
+        "Software as a service (SaaS)",
+        "Infrastructure as a service (IaaS)",
+        "Platform as a service (PaaS)",
+        "Data as a service (DaaS)"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P10-14",
+      "chapter": 10,
+      "question": "Which type of virtualization splits available bandwidth into channels to hide the network's complexity?",
+      "choices": [
+        "Server virtualization",
+        "Storage virtualization",
+        "Data virtualization",
+        "Network virtualization"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P10-15",
+      "chapter": 10,
+      "question": "Which choice is NOT one of the common cloud deployment models?",
+      "choices": [
+        "Public cloud",
+        "Private cloud",
+        "Virtual cloud",
+        "Hybrid cloud"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P10-16",
+      "chapter": 10,
+      "question": "A hospital with mission-critical workloads and strong security worries would most likely adopt which cloud model?",
+      "choices": [
+        "Public cloud",
+        "Private cloud",
+        "Hybrid cloud",
+        "Virtual cloud"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P10-17",
+      "chapter": 10,
+      "question": "Red Hat's PaaS-based cloud application platform is called:",
+      "choices": [
+        "OpenShift",
+        "Beanstalk",
+        "AppEngine",
+        "Snowflake"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P10-18",
+      "chapter": 10,
+      "question": "Which service model blends cloud services and Big Data analytics, letting analysts tap centrally managed data and algorithms?",
+      "choices": [
+        "Platform as a service (PaaS)",
+        "Infrastructure as a service (IaaS)",
+        "Data as a service (DaaS)",
+        "Analytics as a service (AaaS)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P10-19",
+      "chapter": 10,
+      "question": "Which application is NOT listed as a promising use of analytics as a service?",
+      "choices": [
+        "Large-scale optimization",
+        "Complex decisions with multiple criteria",
+        "Multi-faceted gene sequencing",
+        "Data and text mining"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P10-20",
+      "chapter": 10,
+      "question": "A manager wants Amazon's cloud-based BI tool for analyzing data and building custom visualizations. Which product fits?",
+      "choices": [
+        "Amazon WorkSpace",
+        "Amazon QuickSight",
+        "OpenShift",
+        "Snowflake"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P10-21",
+      "chapter": 10,
+      "question": "Which SAS offering delivers its analytics software on demand through the cloud?",
+      "choices": [
+        "SAS Viya",
+        "SAS Enterprise Miner",
+        "SAS Web Studio",
+        "SAS Everywhere"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P10-22",
+      "chapter": 10,
+      "question": "A company wants a cloud data warehouse that brings data from many sources into one place for analysis. Which product fits?",
+      "choices": [
+        "Tableau",
+        "SAS Viya",
+        "Amazon QuickSight",
+        "Snowflake"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P10-23",
+      "chapter": 10,
+      "question": "People raise several worries about cloud computing. Which one is NOT on that list?",
+      "choices": [
+        "Loss of control and privacy",
+        "Legal liability",
+        "Intrusion susceptibility",
+        "Political issues across national borders"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P10-24",
+      "chapter": 10,
+      "question": "Which item is NOT on the Cloud Security Alliance's list of top cloud security threats?",
+      "choices": [
+        "Insecure interfaces",
+        "Loss of control and privacy",
+        "Equipment hardware failure",
+        "Data loss and leakage"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P10-25",
+      "chapter": 10,
+      "question": "What is the biggest advantage of cloud analytics?",
+      "choices": [
+        "Advanced analysis tools spread quickly to many users",
+        "It gives users more control over privacy",
+        "It prevents hardware failures",
+        "It eliminates data loss and leakage"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P10-26",
+      "chapter": 10,
+      "question": "Where do analysts today most readily get location-based data?",
+      "choices": [
+        "RFID systems",
+        "Robotic process automation (RPA)",
+        "Augmented reality apps",
+        "Geographic information systems (GIS)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P10-27",
+      "chapter": 10,
+      "question": "Which application is NOT a popular use of GIS-based location analytics?",
+      "choices": [
+        "Predicting how a disease spreads",
+        "Agricultural analytics",
+        "Customer churn analysis",
+        "Crime analytics"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P10-28",
+      "chapter": 10,
+      "question": "A phone carrier adds location detail to its data analysis. Which result should it NOT expect?",
+      "choices": [
+        "Higher operational efficiency",
+        "Fewer privacy issues",
+        "Better quality of service",
+        "More revenue"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P10-29",
+      "chapter": 10,
+      "question": "Phones share their location for real-time location intelligence using several technologies. Which is NOT one of them?",
+      "choices": [
+        "GIS",
+        "GPS",
+        "Wi-Fi",
+        "Cell tower triangulation"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P10-30",
+      "chapter": 10,
+      "question": "An app uses your location, camera images and other available sensors to give you an immersive in-presence experience. What technology is this?",
+      "choices": [
+        "Virtual reality",
+        "Edge computing",
+        "Robotic process automation",
+        "Augmented reality"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P10-31",
+      "chapter": 10,
+      "question": "A driver opens the Waze app. What help does it give?",
+      "choices": [
+        "Finding open parking spots",
+        "Ordering flowers for an occasion",
+        "Navigation through traffic and updates on road conditions",
+        "Recipes from around the world"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P10-32",
+      "chapter": 10,
+      "question": "What is one of the biggest worries about consumer analytics apps?",
+      "choices": [
+        "Safety",
+        "Privacy",
+        "Wasted time",
+        "Social isolation"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P10-33",
+      "chapter": 10,
+      "question": "Scientists use multispectral, high-resolution satellite data for many purposes. Which of these is NOT one of them?",
+      "choices": [
+        "Tracking down specific individuals",
+        "Studying global warming and change",
+        "Monitoring the weather",
+        "Tracking how land is used"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P10-34",
+      "chapter": 10,
+      "question": "A network linking people, animals, devices, sensors and buildings, each with an embedded microprocessor, is called the:",
+      "choices": [
+        "Geographic information system (GIS)",
+        "Edge network",
+        "Cloud",
+        "Internet of Things (IoT)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P10-35",
+      "chapter": 10,
+      "question": "Which statement about the Internet of Things is incorrect?",
+      "choices": [
+        "Huge numbers of objects can be linked",
+        "Every object has its own unique IP address",
+        "Each object communicates over a local area network (LAN)",
+        "Each object can automatically receive, send and store data"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P10-36",
+      "chapter": 10,
+      "question": "Which is NOT a top-level category of the IoT ecosystem?",
+      "choices": [
+        "Building blocks",
+        "Software providers",
+        "Platforms and enablement (horizontals)",
+        "Applications (verticals)"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P10-37",
+      "chapter": 10,
+      "question": "Which item is NOT a major IoT technology building block?",
+      "choices": [
+        "Service providers",
+        "Hardware",
+        "Connectivity",
+        "Applications"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P10-38",
+      "chapter": 10,
+      "question": "Which is NOT a barrier slowing the adoption of smart homes?",
+      "choices": [
+        "Compatibility",
+        "Communication",
+        "Concentration",
+        "Collaboration"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P10-39",
+      "chapter": 10,
+      "question": "Which concern is NOT raised about rolling out self-driving cars?",
+      "choices": [
+        "Delays in IoT data transmission",
+        "Cultural resistance to changing old habits",
+        "Not enough smart roads and infrastructure",
+        "The cost of real-time 3D mapping"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P10-40",
+      "chapter": 10,
+      "question": "A factory runs as much of its analytics as possible on devices out at the network's periphery instead of in a central cloud. This is:",
+      "choices": [
+        "Cloud computing",
+        "Edge computing",
+        "Quantum computing",
+        "Massively parallel processing (MPP)"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P10-41",
+      "chapter": 10,
+      "question": "A company adopts a technology that automates repetitive, high-volume process steps so employees have less work. What is it?",
+      "choices": [
+        "Robotic process automation (RPA)",
+        "Augmented reality (AR)",
+        "Virtual reality (VR)",
+        "Edge computing"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P11-01",
+      "chapter": 11,
+      "question": "In the chapter's opening case, asking whether internal data can be accessed for the project helps settle several issues. Which issue does it NOT address?",
+      "choices": [
+        "Whether outside data sources are needed",
+        "The formats of the data and the work to combine them into one uniform structure",
+        "Calculated fields, lookups and functions to auto-fill columns",
+        "Stronger security, privacy and de-identification measures"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P11-02",
+      "chapter": 11,
+      "question": "In the opening case, the data governance question about data quality checks several things. Which is NOT one of them?",
+      "choices": [
+        "The granularity of the data",
+        "Wrong data types",
+        "Which kind of predictive model to use",
+        "Bad values"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P11-03",
+      "chapter": 11,
+      "question": "The opening case says data science solutions can mix several approaches. Which one is NOT mentioned?",
+      "choices": [
+        "Deep learning models",
+        "Data warehouse cubes for querying",
+        "Statistical analysis and hypothesis testing",
+        "Exploratory data analysis and visualization"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P11-04",
+      "chapter": 11,
+      "question": "During which step of implementing an intelligent system does the team make the business case for it?",
+      "choices": [
+        "Need assessment",
+        "Preparation",
+        "System acquisition",
+        "Impact assessment"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P11-05",
+      "chapter": 11,
+      "question": "In which implementation step does a company decide whether to build the technology in-house or outsource it?",
+      "choices": [
+        "Need assessment",
+        "System development",
+        "Deployment",
+        "System acquisition"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P11-06",
+      "chapter": 11,
+      "question": "Which implementation step compares the system's performance with the original plans and metrics?",
+      "choices": [
+        "Deployment",
+        "Preparation",
+        "Impact assessment",
+        "System development"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P11-07",
+      "chapter": 11,
+      "question": "Which question is a business concern rather than an ethical issue for intelligent systems?",
+      "choices": [
+        "How will it affect jobs?",
+        "Is the return on investment high enough for the company?",
+        "Can it be fair and free of bias?",
+        "How do we keep control of such a complex system?"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P11-08",
+      "chapter": 11,
+      "question": "Which rule is NOT one of the Ten Commandments of computer ethics?",
+      "choices": [
+        "Never use computers for activities the government disapproves of",
+        "Never harm other people by using computers",
+        "Never use computers to steal",
+        "Never use computers to bear false witness"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P11-09",
+      "chapter": 11,
+      "question": "Which business move does NOT make good use of intelligent systems?",
+      "choices": [
+        "Personalizing the customer experience",
+        "Boosting customer engagement",
+        "Detecting problems with intelligent technologies",
+        "Raising prices to recover development costs"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P11-10",
+      "chapter": 11,
+      "question": "A seasoned IT developer's AI project fails because it relies heavily on big data sources unlike anything in their earlier projects. Which implementation issue does this illustrate?",
+      "choices": [
+        "Organizational alignment",
+        "Impact assessment",
+        "Development approach",
+        "Responsible AI"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P11-11",
+      "chapter": 11,
+      "question": "Which outcome is NOT expected from intelligent systems for managers' jobs?",
+      "choices": [
+        "Routine decisions get automated",
+        "Decisions take longer because of complexity",
+        "Decisions need less expertise",
+        "Power shifts among managers"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P11-12",
+      "chapter": 11,
+      "question": "Using data science to study organizational dynamics and employee behavior, and to redesign the organization, is known as:",
+      "choices": [
+        "People analytics",
+        "Operational analytics",
+        "Descriptive analytics",
+        "Resource analytics"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P11-13",
+      "chapter": 11,
+      "question": "Which job is least likely to be lost to advanced intelligent systems?",
+      "choices": [
+        "Tax preparer",
+        "Telemarketer",
+        "Insurance underwriter",
+        "Audiologist"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P11-14",
+      "chapter": 11,
+      "question": "Which prediction about intelligent systems and work is NOT one the chapter makes?",
+      "choices": [
+        "Many tasks now done by people may be automated",
+        "Productivity will rise",
+        "Change will be fast, with every job directly affected within ten years",
+        "AI will create many new, well-paid jobs"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P11-15",
+      "chapter": 11,
+      "question": "An AI optimist (a utopian) would likely say AI will:",
+      "choices": [
+        "Support people",
+        "Enable innovation",
+        "Work as a partner with humans",
+        "All of the other answers are true"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P11-16",
+      "chapter": 11,
+      "question": "Even if AI turns out well, what challenges might people still face?",
+      "choices": [
+        "Not knowing what to do with extra free time",
+        "Short-term effects on jobs",
+        "Changes to how we work and live",
+        "All of the other answers are true"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P11-17",
+      "chapter": 11,
+      "question": "Which strategic challenge is described as needing a 'fabric' and connectivity across the organization?",
+      "choices": [
+        "Organizational alignment",
+        "Security",
+        "Privacy",
+        "Connecting data silos"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P11-18",
+      "chapter": 11,
+      "question": "Which step is NOT part of the IoT strategy cycle?",
+      "choices": [
+        "Selecting the right analytics products",
+        "Specifying business goals and objectives",
+        "Empowering employees to explore new solutions",
+        "Devising an analytics strategy and plan"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P11-19",
+      "chapter": 11,
+      "question": "SAS proposes a strategy cycle for IoT implementation. Which step is NOT in it?",
+      "choices": [
+        "Expressing an analytic strategy",
+        "Setting standards for data access and privacy handling",
+        "Evaluating the need for edge analytics",
+        "Closing the loop with continuous improvement"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P11-20",
+      "chapter": 11,
+      "question": "Which task is NOT one AI performs in the legal profession?",
+      "choices": [
+        "Deciding the outcome of complicated lawsuits",
+        "Predicting the likely result of a case",
+        "Giving legal advice to consumers",
+        "Spotting patterns in regulatory conflict data"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P11-21",
+      "chapter": 11,
+      "question": "Which statement about privacy is false?",
+      "choices": [
+        "People interpret privacy in different ways",
+        "Privacy has a long history of legal, ethical and social questions",
+        "Privacy means being left alone, free from unreasonable personal intrusion",
+        "Automated data collection means privacy now gets less attention"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P11-22",
+      "chapter": 11,
+      "question": "A company has its staff wear badges with embedded sensors that track them. This is an example of:",
+      "choices": [
+        "Responsible AI",
+        "Digital labor",
+        "Workplace analytics",
+        "Citizen data science"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P11-23",
+      "chapter": 11,
+      "question": "Which is NOT a key principle of responsible AI?",
+      "choices": [
+        "Transparency",
+        "Predictive accuracy",
+        "Inclusiveness",
+        "Privacy and security"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P11-24",
+      "chapter": 11,
+      "question": "The principle that people must take part in ethical decisions to a degree that matches the risk level is called:",
+      "choices": [
+        "Human agency",
+        "Accountability",
+        "Lawfulness and compliance",
+        "Transparency"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P11-25",
+      "chapter": 11,
+      "question": "In which implementation step should a company check whether it is ready for analytics and AI?",
+      "choices": [
+        "Need assessment",
+        "Deployment",
+        "Impact assessment",
+        "Preparation"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P11-26",
+      "chapter": 11,
+      "question": "A person's claim to be left alone and free from unreasonable intrusion into their personal life is the definition of:",
+      "choices": [
+        "Security",
+        "Accountability",
+        "Privacy",
+        "Human agency"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P11-27",
+      "chapter": 11,
+      "question": "Which topic is NOT part of planning a deployment strategy for intelligent systems?",
+      "choices": [
+        "Choosing between building in-house, partnering or outsourcing",
+        "Arranging to replace staff with teams of robots",
+        "Justifying the investment in intelligent projects",
+        "Overcoming employee resistance such as fear of job loss"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P11-28",
+      "chapter": 11,
+      "question": "KPMG suggests steps for digital labor. Which step is NOT one of them?",
+      "choices": [
+        "Planning how to roll back digital labor efforts",
+        "Setting priority areas for technology innovation",
+        "Developing a plan for employees",
+        "Finding providers and partners to carry out the plans"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P11-29",
+      "chapter": 11,
+      "question": "When IT staff and operations staff must work as one team on an IoT project, which issue is being addressed?",
+      "choices": [
+        "Connecting data silos",
+        "Privacy",
+        "Security",
+        "Organizational alignment"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P11-30",
+      "chapter": 11,
+      "question": "What comes first when turning industrial IoT into a competitive advantage?",
+      "choices": [
+        "Expressing an analytic strategy",
+        "Evaluating the need for edge analytics",
+        "Specifying the business goals",
+        "Choosing analytics solutions"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P11-31",
+      "chapter": 11,
+      "question": "Which liability question is NOT among the important legal questions raised about intelligent systems?",
+      "choices": [
+        "Who is liable if a firm goes bankrupt after following an AI system's advice?",
+        "Is the person who ran the system responsible for bad outcomes?",
+        "Do auditing firms share liability for inadequate audit tests?",
+        "Are the system's developers jointly liable?"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P11-32",
+      "chapter": 11,
+      "question": "Ideally, who should be the owner of an individual's private data?",
+      "choices": [
+        "The individual",
+        "The government",
+        "The app that collects it",
+        "The network provider"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P11-33",
+      "chapter": 11,
+      "question": "Which topic is NOT considered an ethical issue for intelligent systems?",
+      "choices": [
+        "Electronic surveillance",
+        "Software piracy",
+        "Ethics in designing BI and AI systems",
+        "Monitoring and protecting sensitive physical assets"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P11-34",
+      "chapter": 11,
+      "question": "Several labels describe efforts to make AI ethical, fair and relatively harmless. Which label is NOT one of them?",
+      "choices": [
+        "Responsible AI",
+        "Trustworthy AI",
+        "Robust AI",
+        "Ethical AI"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P11-35",
+      "chapter": 11,
+      "question": "In responsible AI, a model's ability to explain and justify its predictions or decisions is called:",
+      "choices": [
+        "Consistency",
+        "Interpretability",
+        "Robustness",
+        "Human agency"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P11-36",
+      "chapter": 11,
+      "question": "Which item does NOT belong among the general ethical principles of AI?",
+      "choices": [
+        "Reliability, robustness and security",
+        "Accountability",
+        "Human agency",
+        "Lawfulness and compliance"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P11-37",
+      "chapter": 11,
+      "question": "AI principles are split into general ethical principles and epistemic principles. Which one is epistemic?",
+      "choices": [
+        "Accountability",
+        "Human agency",
+        "Lawfulness and compliance",
+        "Reliability, robustness and security"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P11-38",
+      "chapter": 11,
+      "question": "An HR team applies data science to understand employee behavior and reshape the organization. What is this field called today?",
+      "choices": [
+        "Operational analytics",
+        "Organizational analytics",
+        "People analytics",
+        "Citizen data science"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P11-39",
+      "chapter": 11,
+      "question": "The debate over intelligent systems and jobs is heated today. Which reason does NOT explain why?",
+      "choices": [
+        "They could automate many kinds of jobs",
+        "Companies doubt the systems pay off financially",
+        "Their capabilities are growing fast",
+        "Their edge over manual labor is large and widening"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "P11-40",
+      "chapter": 11,
+      "question": "Which occupation has NOT already been at least partly replaced by intelligent systems?",
+      "choices": [
+        "Audiologists",
+        "Sports reporters",
+        "Online marketers",
+        "Financial analysts and advisors"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "P11-41",
+      "chapter": 11,
+      "question": "Which job faces a high risk of being taken over by intelligent systems?",
+      "choices": [
+        "Audiologists",
+        "Emergency management directors",
+        "First-line supervisors of firefighters",
+        "Tax preparers"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "P11-42",
+      "chapter": 11,
+      "question": "Which public figure warned that developing full artificial intelligence might mean the end of humanity?",
+      "choices": [
+        "Elon Musk",
+        "Bill Gates",
+        "Stephen Hawking",
+        "Steve Jobs"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "P11-43",
+      "chapter": 11,
+      "question": "A marketing manager with no formal math or statistics training learns analytics tools and builds models for their own team. What is this person called?",
+      "choices": [
+        "Business intelligence analyst",
+        "Citizen data scientist",
+        "People analytics specialist",
+        "Data whisperer"
+      ],
+      "answer": 1
+    }
+  ]
+}
